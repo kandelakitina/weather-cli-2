@@ -1,0 +1,11 @@
+{
+	"name": "Weather-CLI App 2",
+	"exports": "./main.ts",
+	"version": "0.0.1",
+	"tasks": {
+		"dev": "deno run --allow-net=geocoding-api.open-meteo.com,api.open-meteo.com main.ts"
+	},
+	"imports": {
+		"@std/cli": "jsr:@std/cli@^1.0.25"
+	}
+}
